@@ -1,0 +1,2 @@
+numpy>=1.24
+# Optional GPU: install a CuPy package matching your CUDA version, e.g. cupy-cuda12x
